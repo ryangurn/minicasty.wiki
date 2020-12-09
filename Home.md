@@ -8,6 +8,8 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [update and delete an episode](update-and-delete-an-episode)
 
+[create a page](create page)
+
 [update and delete page content](update-and-delete-content-from-a-page)
 
 [view an episodes public web page](view-episode's-page)
