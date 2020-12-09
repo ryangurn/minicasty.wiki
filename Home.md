@@ -4,3 +4,5 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [update podcast settings](update-podcast-settings.md)
 
+[create episode](create-episode.md)
+
