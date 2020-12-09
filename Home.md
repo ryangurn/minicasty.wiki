@@ -16,6 +16,8 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [update and delete page content](update-and-delete-content-from-a-page)
 
+[show podcast/episode info on pages](show-podcast-and-or-episode-details-on-pages)
+
 [view an episodes public web page](view-episode's-page)
 
 [view stats](view-basic-statistics)
