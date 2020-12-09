@@ -18,3 +18,7 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [view an episodes public web page](view-episode's-page)
 
+[view stats](view-basic-statistics)
+
+[view rss feeds](view-rss-feeds)
+

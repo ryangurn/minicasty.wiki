@@ -1,6 +1,6 @@
 # update a page
 
-1. go to the [pages section](http://ix.cs.uoregon.edu/~rgurnick/pages)
+1. go to the [pages section](http://ix.cs.uoregon.edu/~rgurnick/final/pages)
    ![](images/26.png)
 2. click on **update** next to the page you wish to update.
    ![](images/27.png)
@@ -9,7 +9,7 @@
 
 # delete a page
 
-1. go to the [pages section](http://ix.cs.uoregon.edu/~rgurnick/pages)
+1. go to the [pages section](http://ix.cs.uoregon.edu/~rgurnick/final/pages)
    ![](images/26.png)
 2. click on **update** next to the page you wish to delete.
    ![](images/27.png)
