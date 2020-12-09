@@ -6,3 +6,5 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [create episode](create-episode.md)
 
+[update and delete an episode](update-and-delete-an-episode.md)
+
