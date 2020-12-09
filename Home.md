@@ -10,6 +10,8 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [create a page](create-page)
 
+[add content to a page](add-content-to-a-page)
+
 [update and delete page content](update-and-delete-content-from-a-page)
 
 [view an episodes public web page](view-episode's-page)
