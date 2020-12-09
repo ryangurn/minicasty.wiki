@@ -8,3 +8,5 @@ this area will mainly act as a user guide for utilization of this application. p
 
 [update and delete an episode](update-and-delete-an-episode)
 
+[view an episodes public web page](view-episode's-page)
+
